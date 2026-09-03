@@ -1,29 +1,54 @@
 1 Mål
 
 1.1 Bakgrunn
+
 1.2 Produktvisjon (Jfr. Sommerville: For … som … vil «Appnavn» være en …
 som tilbyr ….. i motsetning til …. vil vår app …..)
+
 1.3 Prosjektmål (splittet i Effektmål, Resultatmål og Læringsmål)
+
 2 Prosjektomfang
+
 2.1 Fagområde
+
 2.2 Avgrensning
+
 2.3 Oppgavebeskrivelse (vektlegges spesielt)
+
 3 Prosjektorganisering
+
 3.1 Ansvar og roller
+
 3.2 Rutiner og grupperegler for
+
 4 Hovedinndeling i prosjektet
+
 4.1 Oppsett av Scrum i prosjektet
+
 4.2 Milepæler
+
 5. Risikostyring
+
 5.1 Risikoidentifisering
+
 5.2 Risikoanalyse
+
 5.3 Planlegging og monitorering
+
 6. Kvalitetssikring
+
 6.1 Plan for dokumentasjon
+
 6.2 Rutiner knyttet til konfigurasjonsstyring
+
 6.3 Verktøybruk
+
 6.4 Teststrategi
+
 7. Gjennomføring
+
 7.1 Gantt-diagram
+
 7.2 Første utkast til Product Backlog
+
 8. Foreløpig skisse over utviklingsmiljø og aktuell teknologi
