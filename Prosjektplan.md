@@ -15,6 +15,13 @@
 
 ### 2.3 Oppgavebeskrivelse (vektlegges spesielt)
 
+## Systemet er utbygde pa teoretiske "mobil-first" app prinsipper.
+## Brukere skal kunne registere seg og logg in med en utvalgte avatar.
+## Systemet tildeler en bruker rolle og autentiserer synlig innhold og funksjoner (feks. administrator, spill, innhold)
+## Brukere skal kunne utfylle skjeamer som beskriver titel, emne
+## Brukere skal kunne søke etter nåværende studiekamerater i de tilbudte kurstilbudene.
+## Vi bygger den opp om ekte aktive emner som pågår i bygget utover uka, feks.
+
 # 3 Prosjektorganisering
 
 ### 3.1 Ansvar og roller
