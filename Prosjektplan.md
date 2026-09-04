@@ -13,6 +13,8 @@
 
 ### 2.2 Avgrensning
 
+#### Appen vil fungere som en prototype med eksempeldata. I denne forstand er den demonstrerbar, men ennå ikke koblet til alle datatillatelser og beskyttede studentdata. (FEIDE) Datamodellen demonstrerer en ontologi modellert for en slik tilkobling.
+
 ### 2.3 Oppgavebeskrivelse (vektlegges spesielt)
 
 #### - Systemet er utbygde pa teoretiske "mobil-first" app prinsipper.
