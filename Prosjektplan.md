@@ -29,7 +29,7 @@
 #### - Noen enkle aktiviteter, spill eller animasjoner, relatert til kontekst med lenker til «venner / kollokviegrupper»
 
 #### - Operasjonelle krav beskriver krav til distribusjon, pålitelighet, kompatibilitet, ytelse og vedlikehold:
-       Vi tenker foreløpig av en "mobile-first" app som har kombatibilitet være tilgjengelig på både mobile enheter og datamaskiner. 
+####   Vi tenker foreløpig av en "mobile-first" app som har kombatibilitet være tilgjengelig på både mobile enheter og datamaskiner. 
 
 # 3 Prosjektorganisering
 
@@ -41,7 +41,7 @@
 
 ### 4.1 Oppsett av Scrum i prosjektet
 
-#### GitHub Projects selv tilbyr et Scrum board
+#### GitHub Projects selv tilbyr et Scrum board. GitHub Roadmap view is the closest thing to a Gantt chart.
 
 ### 4.2 Milepæler
 
