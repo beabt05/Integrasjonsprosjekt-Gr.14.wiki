@@ -10,6 +10,8 @@
 # 2 Prosjektomfang
 
 ### 2.1 Fagområde
+    Fagområdet integrerer og utvider kunnskap, ferdigheter og kompetanse fra ulike fag i studiene.
+
 
 ### 2.2 Avgrensning
 
@@ -25,6 +27,9 @@
 #### - Brukere skal kunne søke etter nåværende studiekamerater i de tilbudte kurstilbudene.
 #### - Vi bygger den opp om ekte aktive emner som pågår i bygget utover uka, feks.
 #### - Noen enkle aktiviteter, spill eller animasjoner, relatert til kontekst med lenker til «venner / kollokviegrupper»
+
+#### - Operasjonelle krav beskriver krav til distribusjon, pålitelighet, kompatibilitet, ytelse og vedlikehold:
+       Vi tenker foreløpig av en "mobile-first" app som har kombatibilitet være tilgjengelig på både mobile enheter og datamaskiner. 
 
 # 3 Prosjektorganisering
 
