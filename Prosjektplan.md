@@ -41,6 +41,8 @@
 
 ### 4.1 Oppsett av Scrum i prosjektet
 
+#### GitHub Projects selv tilbyr et Scrum board
+
 ### 4.2 Milepæler
 
 # 5. Risikostyring
