@@ -2,6 +2,12 @@
 
 ### 1.1 Bakgrunn
 
+Studentlivet er ofte preget av mange lange timer der man sitter alene og jobber med skole, og det kan være vanskelig å finne folk som jobber med samme emne eller som har lignende akademiske mål. I tillegg kan det, spesielt som ny student, være vanskelig å bli kjent med nye folk — særlig for dem som ikke er så sosiale eller deltar mye på arrangementer. I noen tilfeller fører dette til mye isolert selvstudium, redusert motivasjon og færre muligheter for sosialisering.
+
+Å studere sammen med andre har vist seg å øke forståelse og motivasjon, men per nå har vi ikke mange ressurser her på NTNU som gjør det enkelt å finne folk man kan studere med som man ikke allerede er venner med. Dette motiverte oss til å lage Live Study Buddy, en mobilapplikasjon som hjelper NTNU-studenter med å enkelt finne andre som jobber med samme emne på campus, og koble seg sammen med dem som studiepartnere.
+
+Prosjektet er en praktisk integrasjonsoppgave som integrerer frontend, backend og database, noe som gjenspeiler vanlig praksis for programvareutvikling i arbeidslivet. Ved å bygge Live Study Buddy håper vi å hjelpe NTNU-studenter til å studere bedre og sosialisere seg mer, samtidig som vi får praktisk erfaring med full-stack-utvikling og gruppearbeid.
+
 ### 1.2 Produktvisjon (Jfr. Sommerville: For … som … vil «Appnavn» være en …
 ### som tilbyr ….. i motsetning til …. vil vår app …..)
 
