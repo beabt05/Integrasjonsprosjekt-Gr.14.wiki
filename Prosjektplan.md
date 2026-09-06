@@ -8,8 +8,9 @@ Studentlivet er ofte preget av mange lange timer der man sitter alene og jobber 
 
 Prosjektet er en praktisk integrasjonsoppgave som integrerer frontend, backend og database, noe som gjenspeiler vanlig praksis for programvareutvikling i arbeidslivet. Ved å bygge Live Study Buddy håper vi å hjelpe NTNU-studenter til å studere bedre og sosialisere seg mer, samtidig som vi får praktisk erfaring med full-stack-utvikling og gruppearbeid.
 
-### 1.2 Produktvisjon (Jfr. Sommerville: For … som … vil «Appnavn» være en …
-### som tilbyr ….. i motsetning til …. vil vår app …..)
+### 1.2 Produktvisjon
+
+I motsetning til dagens situasjon der de fleste finner ikke noen å studere med utenfor sin vennekrets, vil Live Study Buddy gjøre det mulig å opprette og finne live studieøkter for et gitt fag med angitt tid, sted og antall plasser, slik at studenter kan sende forespørsel for å bli med i en økt som passer dem.
 
 ### 1.3 Prosjektmål (splittet i Effektmål, Resultatmål og Læringsmål)
 
