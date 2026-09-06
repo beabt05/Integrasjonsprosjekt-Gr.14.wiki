@@ -10,10 +10,10 @@
 # 2 Prosjektomfang
 
 ### 2.1 Fagområde
-### Fagområdet integrerer og utvider kunnskap, ferdigheter og kompetanse fra ulike fag i studiene. (Noe har om Prosjektet er innen fagområdet 
-### programvareutvikling og web-design med fokus på utvikling av en "mobile-first" web application. Prosjektet omfatter frontend- og backendutvikling, 
-### brukergrensesnitt og interaksjonsdesign, databehandling og enkel CRUD-operasjoner, samt dynamisk gruppering og oppdatering av brukere i 
-### studiekollokvier. Det benyttes vanlige programvare HTML, CSS, JavaScript, (plus ubestemt backend struktur). GitHub for versjonskontroll og samarbeid.
+#### Fagområdet integrerer og utvider kunnskap, ferdigheter og kompetanse fra ulike fag i studiene. (Noe har om Prosjektet er innen fagområdet 
+programvareutvikling og web-design med fokus på utvikling av en "mobile-first" web application. Prosjektet omfatter frontend- og backendutvikling, 
+brukergrensesnitt og interaksjonsdesign, databehandling og enkel CRUD-operasjoner, samt dynamisk gruppering og oppdatering av brukere i 
+studiekollokvier. Det benyttes vanlige programvare HTML, CSS, JavaScript, (plus ubestemt backend struktur). GitHub for versjonskontroll og samarbeid.
 
 
 ### 2.2 Avgrensning
