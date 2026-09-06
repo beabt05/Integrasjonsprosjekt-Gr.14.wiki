@@ -10,7 +10,10 @@
 # 2 Prosjektomfang
 
 ### 2.1 Fagområde
-    Fagområdet integrerer og utvider kunnskap, ferdigheter og kompetanse fra ulike fag i studiene.
+### Fagområdet integrerer og utvider kunnskap, ferdigheter og kompetanse fra ulike fag i studiene. (Noe har om Prosjektet er innen fagområdet 
+### programvareutvikling og web-design med fokus på utvikling av en "mobile-first" web application. Prosjektet omfatter frontend- og backendutvikling, 
+### brukergrensesnitt og interaksjonsdesign, databehandling og enkel CRUD-operasjoner, samt dynamisk gruppering og oppdatering av brukere i 
+### studiekollokvier. Det benyttes vanlige programvare HTML, CSS, JavaScript, (plus ubestemt backend struktur). GitHub for versjonskontroll og samarbeid.
 
 
 ### 2.2 Avgrensning
@@ -19,14 +22,18 @@
 
 ### 2.3 Oppgavebeskrivelse (vektlegges spesielt)
 
-#### - Systemet er utbygde pa teoretiske "mobil-first" app prinsipper.
-#### - Brukere skal kunne registere seg og logg in med en utvalgte avatar.
-#### - Systemet tildeler en brukerrolle og autentiserer synlig innhold og funksjoner (f.eks. administrator, spill, innhold)
-#### - Brukere skal kunne utfylle skjeamer som beskriver titel, emne, 
-#### - Systemet kobles til database
-#### - Brukere skal kunne søke etter nåværende studiekamerater i de tilbudte kurstilbudene.
-#### - Vi bygger den opp om ekte aktive emner som pågår i bygget utover uka, feks.
-#### - Noen enkle aktiviteter, spill eller animasjoner, relatert til kontekst med lenker til «venner / kollokviegrupper»
+#### 2.3.1 funkjonelle krav
+
+##### - Systemet er utbygde pa teoretiske "mobil-first" app prinsipper.
+##### - Brukere skal kunne registere seg og logg in med en utvalgte avatar.
+##### - Systemet tildeler en brukerrolle og autentiserer synlig innhold og funksjoner (f.eks. administrator, spill, innhold)
+##### - Brukere skal kunne utfylle skjeamer som beskriver titel, emne, 
+##### - Systemet kobles til database
+##### - Brukere skal kunne søke etter nåværende studiekamerater i de tilbudte kurstilbudene.
+##### - Vi bygger den opp om ekte aktive emner som pågår i bygget utover uka, feks.
+##### - Noen enkle aktiviteter, spill eller animasjoner, relatert til kontekst med lenker til «venner / kollokviegrupper»
+
+#### 2.3. Operasjonelle krav
 
 #### - Operasjonelle krav beskriver krav til distribusjon, pålitelighet, kompatibilitet, ytelse og vedlikehold:
 ####   Vi tenker foreløpig av en "mobile-first" app som har kombatibilitet være tilgjengelig på både mobile enheter og datamaskiner. 
