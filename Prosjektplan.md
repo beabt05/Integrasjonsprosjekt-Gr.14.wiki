@@ -58,9 +58,31 @@ Appen vil fungere som en prototype med eksempeldata. I denne forstand er den dem
 * Database administrator 
 * Rapportansvarlig
 
-**Merknad:** Ingen roller er fastsatte, og ansvarsområdene vil rulleres etter behov
+**Merknad:** Ingen roller er fastsatte og ansvarsområdene vil rulleres etter behov
 
 ### 3.2 Rutiner og Grupperegler 
+
+**Møter og tilstedeværelse**
+* Møter hver torsdag fra klokka 11:15 til 14:00. Ved eventuelle behov, så diskuteres enda et møte mellom gruppemedlemmer hvor dag, klokkeslett og fysisk eller digital møteplass avtales på forhånd.
+* Oppmøte til disse møtene er obligatoriske. Fravær fra disse møtene må bli varslet om.
+* Ved eventuelt fravær, så må det bli varslet om på forhånd i god tid før avtalt møte og med begrunnelse. Fravær relatert til sykdom varsles senest 24 timer før møtet, mens andre former for fravær, som reise, jobb, eksamener og liknende henvendelser, varsles dette senest 3 dager før avtalt møte. 
+* Ved gjentakende fravær fra møtene tas dette opp i gruppen og direkte med det aktuelle gruppemedlemmet. Hvis dette gjentar seg, selv etter konfrontering, så kontaktes emneansvarlig.
+
+**Kommunikasjon**
+* Gruppen benytter Microsoft Teams som hovedplattform for kommunikasjon og koordinering utenfor avtalte møter. 
+* Forventet responstid fra hvert gruppemedlem er maksimalt 12 timer i hverdager og mellom 24 og 48 timer i helger.
+
+**Arbeidsfordeling og ansvar**
+* Fordeling av arbeid gjennomføres i gruppens Scrum-møter. Oppgavefordelingen vurderes og bestemmes i felleskap.
+* Det er ikke fastsatt permanente roller og ansvarsområder i gruppen. Ansvar og roller fordeles under Scrum-møtene, basert på prosjektets behov og fremdrift.
+* Dersom et gruppemedlems arbeid ikke oppfyller de avtalte kravene, skal dette tas opp i gruppen. Gruppemedlemmet skal få nødvendig støtte og veiledning fra de andre medlemmene for å kunne forbedre og tilpasse arbeidet til forventet nivå.
+
+**Håndtering av Konflikter**
+* Hvis det oppstår en konflikt eller uenighet mellom gruppemedlemmene, så løses dette med en gruppeavstemning. 
+* Dersom en konflikt ikke løses gjennom avstemning i gruppen, skal saken tas opp videre med emneansvarlig ved neste veiledningsmøte. 
+
+**Retningslinjer for bruk av KI**
+* Bruk av Kunstig intelligens (KI) er tillatt som et støtteverktøy i prosjektarbeidet. Det forventes at gruppemedlemmene selv forstår og kan forklare innholdet. All bruk av KI skal dokumenteres på en tydelig måte, slik at det spesifiseres hva verktøyet blir brukt til og hvilken sammenheng det er benyttet.
 
 
 ### 4.1 Oppsett av Scrum i prosjektet
@@ -77,7 +99,7 @@ Appen vil fungere som en prototype med eksempeldata. I denne forstand er den dem
 
 **Falske profiler:** Personer kan opprette profiler med falsk identitet eller feil brukerinformasjon ved f.eks. å bruke scripts eller bots som gjør dette for dem, noe som kan føre til svindel av andre brukere, uønsket kontakt og redusert tillitt til plattformen. 
 
-**Nedetid og serverfeil: **Tekniske feil som fører til at plattformen ikke er aktiv. Dette kan komme fra for høy belastning, databasefeil, problemer hos serverleverandør, feil etter en oppdatering, osv. 
+**Nedetid og serverfeil:** Tekniske feil som fører til at plattformen ikke er aktiv. Dette kan komme fra for høy belastning, databasefeil, problemer hos serverleverandør, feil etter en oppdatering, osv. 
 
 **Misbruk av plattformen:** Brukere kan benytte plattformen til andre formål enn det den er laget for. Dette kan være trakassering, spam, prøve å svindle andre brukere, eller akademisk juks.
 
