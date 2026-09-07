@@ -100,6 +100,16 @@ Nummer | Risiko | Sannsynlighet | Konsekvens | Tiltak
 
 ### 5.3 Planlegging og monitorering
 
+Nummer | Risiko | Tiltak
+-- | -- | --
+1 | Datainnbrudd | Sikre   passordrutiner, bruke kryptering, begrense tilgang til brukerdata og ha jevnlige sikkerhetstester
+2 | Falske profiler | Innføre form for 2-trinns verifisering gjennom e-post, mobilnummer, eller innføre bruk av feide innlogging
+3 | Nedetid og serverfeil | Bruke stabil hosting, overvåke systemet ofte og ha rutiner ved feil for rask gjenoppretting
+4 | Misbruk av plattformen | Ha tydelige bruksvilkår, eventuelt implementere rapporteringsfunksjon, samt mulighet for å suspendere/utestenge brukere
+5 | Skaleringsproblemer |  Velge en teknisk løsning som kan håndtere økt trafikk og gjennomføre belastningstester før store lanseringer
+6 | Uønsket deling av personopplysninger | Begrense både bruk og synlighet av personlige opplysninger, gi brukeren innstillinger for å kontrollere personvernsinnstillinger og tydelig informere brukeren om hvordan data brukes
+7 | Tap av brukerdata | Ta regelmessige   sikkerhetskopieringer og ha rutiner for gjenoppretting av tapt data
+
 
 # 6. Kvalitetssikring
 
