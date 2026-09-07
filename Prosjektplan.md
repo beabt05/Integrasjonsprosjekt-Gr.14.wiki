@@ -74,11 +74,28 @@ Appen vil fungere som en prototype med eksempeldata. I denne forstand er den dem
 
 ### 6.1 Plan for dokumentasjon
 
+* Gruppen fører referat fra alle møter i notater i teams chatten
+* Tekniske beslutninger som valg av database i prosjektets README på Github
+* Sprintmål og fremdrift dokumenteres i Github Prosjektet
+
 ### 6.2 Rutiner knyttet til konfigurasjonsstyring
+
+* Kildekode versjonskontrolleres med Git og lagres på Github
+* Gruppen jobber i egen feature branches og oppretter pull-request før koden merges til main
+* Minst en annen gruppe deltaker skal se over koden før merge
+
 
 ### 6.3 Verktøybruk
 
+* Github for versjonskontroll
+* Teams for daglig kommunikasjon
+* Github Projects for oppgavestyring og sprintplanlegging
+
 ### 6.4 Teststrategi
+
+* Funksjonalitet testes manuelt av gruppemedlemmer før oppgaven merkeres som ferdig
+* For kritiske funksjoner skrives enkle automiserte tester der det er hensiktsmessig
+* Feil som oppdages blir logget som egne saker i Projects og prioriteres i neste sprint
 
 # 7. Gjennomføring
 
