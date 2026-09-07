@@ -60,6 +60,7 @@ Appen vil fungere som en prototype med eksempeldata. I denne forstand er den dem
 #### GitHub Projects selv tilbyr et Scrum board. GitHub Roadmap view is the closest thing to a Gantt chart.
 
 ### 4.2 Milepæler
+#### M1 – Project scope defined (1st utkast)
 
 # 5. Risikostyring
 
