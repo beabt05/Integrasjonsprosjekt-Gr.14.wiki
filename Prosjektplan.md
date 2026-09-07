@@ -105,3 +105,12 @@ Appen vil fungere som en prototype med eksempeldata. I denne forstand er den dem
 
 # 8. Foreløpig skisse over utviklingsmiljø og aktuell teknologi
 
+* Code editor - VS Code
+* Version Control - GitHub
+* Project Management - GitHub Projects
+* Communications - Teams
+* Design - Figma
+
+* Backend - Node.js
+* Frontend - No Framework approach, HTML/CSS/JS
+* Database - Not decided yet
