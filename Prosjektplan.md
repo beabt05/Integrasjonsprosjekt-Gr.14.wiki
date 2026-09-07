@@ -123,7 +123,7 @@ Nummer | Risiko | Sannsynlighet | Konsekvens | Tiltak
 7 | Tap av brukerdata | Usannsynlig | Høy | Ja
 
 
-### 5.3 Planlegging og monitorering
+### 5.3 Planlegging og Tiltak
 
 Nummer | Risiko | Tiltak
 -- | -- | --
