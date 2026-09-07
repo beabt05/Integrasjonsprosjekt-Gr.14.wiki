@@ -15,7 +15,7 @@ I motsetning til dagens situasjon der de fleste finner ikke noen å studere med 
 ### 1.3 Prosjektmål (splittet i Effektmål, Resultatmål og Læringsmål)
 
 #### Effektmål
-Hjelpe studenter ved NTNUi Gjøvik etablere nye studierelasjoner på tvers av eksisterende vennekretser
+Hjelpe studenter ved NTNU i Gjøvik etablere nye studierelasjoner på tvers av eksisterende vennekretser
 #### Resultatmål
 Et fungerende demo app(MVP) der studenter kan opprette og bli med på live studieøkter med en begrenset mengde fag innen 9. Desember
 #### Læringsmål
@@ -49,20 +49,23 @@ Appen vil fungere som en prototype med eksempeldata. I denne forstand er den dem
 
 # 3 Prosjektorganisering
 
-### 3.1 Ansvar og roller
+### 3.1 Roller
 
-Researcher, contributor, back-end, front-end, coder, dev, scrum-lead, database person.Admin-roller som Scrum master og rapportskriving vil rotere etter hva vi synes passer. Andre roller bestemmes av oppgave, interesse eller erfaring. 
+* Researcher
+* Back-end 
+* Front-end 
+* Scrum-maser/Fremdriftsansvarlig 
+* Database administrator 
+* Rapportansvarlig
 
-### 3.2 Rutiner og grupperegler .. ukentlig Scrum sessjoner torsdag ettermiddag mellom kl.12-16 (pa kampus), 
-ukentlige Scrum-økter torsdager ettermiddag mellom 12-16 (på campus), oppgavefordeling og videre koding følges opp med Teams-møter på søndager etter behov. Hver må selv finne tid til fremgang på oppgaver mellom møtene. 5-8 timer per uke (per person).  
+**Merknad:** Ingen roller er fastsatte, og ansvarsområdene vil rulleres etter behov
 
-Forventninger til tilgjengelig responstid på Teams 12 timer på arbeidsdager (samme dag eller neste morgen). Vi gir beskjed på forhånd hvis vi ikke vil være tilgjengelige.
-
+### 3.2 Rutiner og Grupperegler 
 
 
 ### 4.1 Oppsett av Scrum i prosjektet
 
-#### GitHub Projects selv tilbyr et Scrum board. GitHub Roadmap view is the closest thing to a Gantt chart.
+#### GitHub Projects selv tilbyr et Scrum board. GitHub Roadmap view er det nærmeste et Gantt diagram.
 
 ### 4.2 Milepæler
 #### M1 – Project scope defined (1st utkast 7.9.26) Requirements, delimitations, roles, and basic concept agreed
