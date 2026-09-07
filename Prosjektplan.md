@@ -70,6 +70,20 @@ Forventninger til tilgjengelig responstid på Teams 12 timer på arbeidsdager (s
 # 5. Risikostyring
 
 ### 5.1 Risikoidentifisering
+**Datainnbrudd:** Uautoriserte kan finne en måte å misbruke eller omgå sikkerhetssystemene på plattformen. Dette kan føre til tilgang til sensitive data og brukeropplysninger og tilgang til deler av systemet.
+
+**Falske profiler:** Personer kan opprette profiler med falsk identitet eller feil brukerinformasjon ved f.eks. å bruke scripts eller bots som gjør dette for dem, noe som kan føre til svindel av andre brukere, uønsket kontakt og redusert tillitt til plattformen. 
+
+**Nedetid og serverfeil: **Tekniske feil som fører til at plattformen ikke er aktiv. Dette kan komme fra for høy belastning, databasefeil, problemer hos serverleverandør, feil etter en oppdatering, osv. 
+
+**Misbruk av plattformen:** Brukere kan benytte plattformen til andre formål enn det den er laget for. Dette kan være trakassering, spam, prøve å svindle andre brukere, eller akademisk juks.
+
+**Skaleringsproblemer:** Antallet brukere øker på kort tid til det punket der hvor det fører til treghet, feil med plattformen, eller redusert tilgjengelighet.
+
+**Uønsket deling av personopplysninger:** Brukere setter inn personopplysninger som de ikke ønsker å dele til enten produkteiere eller til andre brukere. Dette kan føre til misbruk av personopplysninger og senere redusert tillitt.
+
+**Tap av brukerdata:** Feil i program som skyldes av menneskelig/tekniske feil eller mangelfulle sikkerhetskopieringer, kan føre til tap av brukerprofiler og annen relevant lagret data går tapt. 
+
 
 ### 5.2 Risikoanalyse
 
