@@ -29,7 +29,7 @@ Fagområdet integrerer og utvider kunnskap, ferdigheter og kompetanse fra ulike 
 
 Appen vil fungere som en prototype med eksempeldata. I denne forstand er den demonstrerbar, men ennå ikke koblet til alle datatillatelser og beskyttede studentdata. (FEIDE) Datamodellen demonstrerer en ontologi modellert for en slik tilkobling.
 
-### 2.3 Oppgavebeskrivelse (vektlegges spesielt)
+### 2.3 Oppgavebeskrivelse
 
 #### 2.3.1 funkjonelle krav
 
