@@ -84,6 +84,7 @@ Appen vil fungere som en prototype med eksempeldata. I denne forstand er den dem
 **Retningslinjer for bruk av KI**
 * Bruk av Kunstig intelligens (KI) er tillatt som et støtteverktøy i prosjektarbeidet. Det forventes at gruppemedlemmene selv forstår og kan forklare innholdet. All bruk av KI skal dokumenteres på en tydelig måte, slik at det spesifiseres hva verktøyet blir brukt til og hvilken sammenheng det er benyttet.
 
+# 4 Hovedinndeling i prosjektet
 
 ### 4.1 Oppsett av Scrum i prosjektet
 
