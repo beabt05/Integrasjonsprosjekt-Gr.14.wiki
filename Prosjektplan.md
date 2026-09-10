@@ -52,10 +52,10 @@ Appen vil fungere som en prototype med eksempeldata. I denne forstand er den dem
 ### 3.1 Roller
 
 * Researcher
-* Back-end 
-* Front-end 
+* Back-end - 
+* Front-end - 
 * Scrum-master/Fremdriftsansvarlig - Beab
-* Database administrator 
+* Database administrator - Beab 
 * Rapportansvarlig
 
 **Merknad:** Ingen roller er fastsatte og ansvarsområdene vil rulleres etter behov
