@@ -54,7 +54,7 @@ Appen vil fungere som en prototype med eksempeldata. I denne forstand er den dem
 * Researcher
 * Back-end 
 * Front-end 
-* Scrum-maser/Fremdriftsansvarlig 
+* Scrum-master/Fremdriftsansvarlig - Beab
 * Database administrator 
 * Rapportansvarlig
 
