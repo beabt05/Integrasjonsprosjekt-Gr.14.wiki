@@ -12,18 +12,25 @@ Prosjektet er en praktisk integrasjonsoppgave som integrerer frontend, backend o
 
 I motsetning til dagens situasjon der de fleste finner ikke noen å studere med utenfor sin vennekrets, vil Live Study Buddy gjøre det mulig å opprette og finne live studieøkter for et gitt fag med angitt tid, sted og antall plasser, slik at studenter kan sende forespørsel for å bli med i en økt som passer dem.
 
-### 1.3 Prosjektmål (splittet i Effektmål, Resultatmål og Læringsmål)
+### 1.3 Prosjektmål 
 
-#### Effektmål
+### 1.3.1 Effektmål
+
 Hjelpe studenter ved NTNU i Gjøvik etablere nye studierelasjoner på tvers av eksisterende vennekretser
-#### Resultatmål
+#### 1.3.2 Resultatmål
 Et fungerende demo app(MVP) der studenter kan opprette og bli med på live studieøkter med en begrenset mengde fag innen 9. Desember
-#### Læringsmål
+Utvikling av en "mobile-first" web application. Prosjektet omfatter  og enkel CRUD-operasjoner, samt dynamisk gruppering og oppdatering av online brukere i studiekollokvier. Det benyttes vanlige programvare HTML, CSS, JavaScript, (plus ubestemt backend struktur). GitHub for versjonskontroll og samarbeid.
+#### 1.3.3 Læringsmål  (Hva skal vi lære ved å gjøre det?)
 Gruppen ønsker å bli bedre til å anvende teoretisk kunnskap fra studiet i et praktisk prosjekt, samt utvikle bedre samarbeidsevner ved å fordele oppgaver basert på hverandres styrker og erfaring
+
 # 2 Prosjektomfang
 
+Web Development, frontend- og backend- utvikling, brukergrensesnitt og interaksjonsdesign, databehandling.
+
 ### 2.1 Fagområde
-Fagområdet integrerer og utvider kunnskap, ferdigheter og kompetanse fra ulike fag i studiene. (Noe har om Prosjektet er innen fagområdet programvareutvikling og web-design med fokus på utvikling av en "mobile-first" web application. Prosjektet omfatter frontend- og backendutvikling, brukergrensesnitt og interaksjonsdesign, databehandling og enkel CRUD-operasjoner, samt dynamisk gruppering og oppdatering av online brukere i studiekollokvier. Det benyttes vanlige programvare HTML, CSS, JavaScript, (plus ubestemt backend struktur). GitHub for versjonskontroll og samarbeid.
+
+Prosjektet ligger innenfor fagområdene programvareutvikling, webteknologi og databaser. Det innebærer utviklingen av en nettbasert app 
+hvor brukere kan finne og bli med i uformelle studiegrupper og fagbaserte aktiviteter i bygningene.
 
 ### 2.2 Avgrensning
 
