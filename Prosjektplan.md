@@ -38,7 +38,7 @@ hvor brukere kan finne og bli med i uformelle studiegrupper og fagbaserte aktivi
 
 ### 2.2 Avgrensning
 
-Appen vil fungere som en prototype med eksempeldata. I denne forstand er den demonstrerbar, men ennå ikke koblet til alle datatillatelser og beskyttede studentdata. (FEIDE) Datamodellen demonstrerer en ontologi modellert for en slik tilkobling.
+Appen vil fungere som en prototype med eksempeldata om ekte kurs og pensum temaer. I denne forstand er den demonstrerbar, men ennå ikke koblet til alle datatillatelser og beskyttede studentdata som StudentWeb eller Canvass. Datamodellen beskriver de sentrale entitetene og relasjonene i prototypen. Modellen inkluderer også en konseptuell klasse digramering (UML) av hvordan systemets bruker- og innloggingsdata kan knyttes til en sikker identitets- eller studenttjeneste (som FEIDE).
 
 ### 2.3 Oppgavebeskrivelse
 
