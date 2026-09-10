@@ -19,7 +19,9 @@ I motsetning til dagens situasjon der de fleste finner ikke noen å studere med 
 Hjelpe studenter ved NTNU i Gjøvik etablere nye studierelasjoner på tvers av eksisterende vennekretser
 #### 1.3.2 Resultatmål
 Et fungerende demo app (MVP) der studenter kan opprette og bli med på live studieøkter med en begrenset mengde fag innen 9. Desember som demonstrerer prosjektets viktigste funksjoner.
-Utvikling av en "mobile-first" web application (PWA). Prosjektet implementerer enkel CRUD-operasjoner, samt dynamisk gruppering og oppdatering av online brukere i studiekollokvier. Det benyttes vanlige programvare HTML, CSS, JavaScript, (plus ubestemt backend struktur). GitHub for versjonskontroll og samarbeid.
+Utvikling av en "mobile-first" web application (PWA). Prosjektet implementerer enkel CRUD-operasjoner, samt dynamisk gruppering og oppdatering av online brukere i studiekollokvier. 
+Innlogging/brukerhåndtering, opprett/oppdater data (CRUD), fyll ut/skjønn deg i en gruppe, vis den resulterende informasjonen. 
+Det benyttes vanlige programvare HTML, CSS, JavaScript, (plus ubestemt backend struktur). GitHub for versjonskontroll og samarbeid.
 
 #### 1.3.3 Læringsmål  (Hva skal vi lære ved å gjøre det?)
 Gruppen ønsker å bli bedre til å anvende teoretisk kunnskap fra studiet i et praktisk prosjekt, samt utvikle bedre samarbeidsevner ved å fordele oppgaver basert på hverandres styrker og erfaring
