@@ -52,8 +52,8 @@ Appen vil fungere som en prototype med eksempeldata. I denne forstand er den dem
 ### 3.1 Roller
 
 * Researcher
-* Back-end - 
-* Front-end - 
+* Back-end - Ife
+* Front-end - Art
 * Scrum-master/Fremdriftsansvarlig - Beab
 * Database administrator - Beab 
 * Rapportansvarlig
