@@ -34,7 +34,7 @@ Web Development, frontend- og backend- utvikling, brukergrensesnitt og interaksj
 ### 2.1 Fagområde
 
 Prosjektet ligger innenfor fagområdene programvareutvikling, webteknologi og databaser. Det innebærer utviklingen av en nettbasert app 
-hvor brukere kan finne og bli med i uformelle studiegrupper og fagbaserte aktiviteter i bygningene.
+hvor brukere kan finne og bli med i uformelle studiegrupper og fagbaserte aktiviteter i bygningene. Konseptet er for en app som legger til rette for bredere sosial kontakt for andre studenter i alle studiene som tilbys på campus. Appen skal støtte selvorganiserte kollokviegrupper og fungere som et sosialt oppmøte- og koordineringsverktøy innenfor det registrerte studentmiljøet. Den retter seg mot studenter som ønsker å møtes for faglig arbeid i en uformell sosial kontekst.
 
 ### 2.2 Avgrensning
 
