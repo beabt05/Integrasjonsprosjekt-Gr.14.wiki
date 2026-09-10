@@ -56,7 +56,7 @@ Appen vil fungere som en prototype med eksempeldata. I denne forstand er den dem
 * Front-end - Art
 * Scrum-master/Fremdriftsansvarlig - Beab
 * Database administrator - Beab 
-* Rapportansvarlig
+* Rapportansvarlig - Ife
 
 **Merknad:** Ingen roller er fastsatte og ansvarsområdene vil rulleres etter behov
 
