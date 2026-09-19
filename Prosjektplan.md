@@ -189,6 +189,11 @@ Nummer | Risiko | Tiltak
 * Communications - Teams
 * Design - Figma
 
-* Backend - Node.js
+* Backend - Node.js / Express
 * Frontend - No Framework approach, HTML/CSS/JS
 * Database - Not decided yet
+
+# 9. Bibliografi
+
+Hahn, E. M. (2016). Express in action: Writing, building, and testing Node.js applications. Manning Publications.
+
