@@ -1,3 +1,5 @@
+
+[PROG2052 Integrasjonsprosjekt  Prosjektstatusrapport Gruppe 14.pdf](https://github.com/user-attachments/files/33578796/PROG2052.Integrasjonsprosjekt.Prosjektstatusrapport.Gruppe.14.pdf)
 ![alt](url)<html><head></head><body><h1>Prosjektstatusrapport</h1>
 
   |  [[text](url)](https://studntnu-my.sharepoint.com/:w:/g/personal/artjo_ntnu_no/IQAdz3D4QGkmQ5pjG_0SWarwAUWYxaQ3O-blzsFzB5kijM0?e=aeyfcw)
