@@ -729,3 +729,5 @@ Vi planlegger eventuell brukertesting i siste del av oktober.
 
 - **Figma-flow:** <https://www.figma.com/proto/z56jzqN8cyImzh97Dt1g7R/Study-Buddy?node-id=2-1443&starting-point-node-id=2%3A1443&t=hLZKoLB60qvTSo0o-1>
 - Hahn, E. M. (2016). *Express in action: Writing, building, and testing Node.js applications.* Manning Publications.
+
+https://studntnu-my.sharepoint.com/:w:/g/personal/artjo_ntnu_no/IQAdz3D4QGkmQ5pjG_0SWarwAUWYxaQ3O-blzsFzB5kijM0?e=aeyfcw
