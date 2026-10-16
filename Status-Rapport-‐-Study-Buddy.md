@@ -685,9 +685,9 @@ Selv om vi har identifisert spesialiseringsomrader for a veilede oppgavedelegeri
 ![[Innhold i studenter-tabellen, hentet via MariaDB i terminalen](https://claude.ai/chat/images/studenter-tabell.png)](images/studenter-tabell.png)
 <img width="1203" height="248" alt="Screenshot 2026-10-16 183308" src="https://github.com/user-attachments/assets/45d40908-303f-44f2-a591-c557f939390f" />
 
-![[Figur X. MariaDB/SQL i GitHub Codespaces terminal viser strukturen til "Study Buddy" bruker-tabell.]
+<img width="1203" height="248" alt="Screenshot 2026-10-16 183308" src="https://github.com/user-attachments/assets/d53fa845-ebda-43c0-915a-cc5af0404e41" />
+<img width="967" height="316" alt="Screenshot 2026-10-14 202908" src="https://github.com/user-attachments/assets/b005269d-ba63-4eb7-ad9e-da1d225436f1" />
 
-*Figur X. MariaDB/SQL i GitHub Codespaces terminal viser struktuen til "Study Buddy" bruker-tabell.*
 
 ### 4.2 API-struktur
 
@@ -697,7 +697,7 @@ Databaseløsningen for “Study Buddy” kode-prototypen er distribuerte i hver 
 
 <img width="967" height="316" alt="Screenshot 2026-10-14 202908" src="https://github.com/user-attachments/assets/15ffac88-cb07-4dcc-ad13-11fd81bd86e1" />
 
-![[Tabellene i study_buddy-databasen i phpMyAdmin](https://claude.ai/chat/images/phpmyadmin-tabeller.png)](images/phpmyadmin-tabeller.png)
+
 
 > *[Metode, endepunkt, tilgangskrav, forespørsel og svar for valgte operasjoner.]*
 
@@ -705,7 +705,8 @@ Databaseløsningen for “Study Buddy” kode-prototypen er distribuerte i hver 
 
 > *[Viktige skjermbilder, flyt, validering og relevante klasser eller moduler.]*
 
-<img width="442" height="156" alt="figma flow" src="https://github.com/user-attachments/assets/3a85a7f2-904c-46c4-9c74-b5017563a78f" />
+<img width="442" height="156" alt="figma flow" src="https://github.com/user-attachments/assets/d1b80a8e-ba5f-48dd-9d7e-333f430318cd" />
+
 
 Høy fidelitet, brukertestbar prototype “flows” er forberedt for viedere utvikling av flyt og oppforsel av knapp og varierte front-end funksjoner. Vi bruker Figma for enkel front-end spesifisering av layout i app prototypen, og Code Pen for kodet testing HTML, CSS, JavaScript sketches. Det er en del av design prossessen som ligger ofte før Front-End. Vi starter uansett med noen tekiske og operasjonelle krav, og demonstrere interaksjoner og UI design, typografi, farger, utseeende skjermer og kan begynne a teste logic til burker navigering.
 
