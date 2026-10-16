@@ -688,6 +688,7 @@ Selv om vi har identifisert spesialiseringsomrader for a veilede oppgavedelegeri
 <img width="1203" height="248" alt="Screenshot 2026-10-16 183308" src="https://github.com/user-attachments/assets/d53fa845-ebda-43c0-915a-cc5af0404e41" />
 <img width="967" height="316" alt="Screenshot 2026-10-14 202908" src="https://github.com/user-attachments/assets/b005269d-ba63-4eb7-ad9e-da1d225436f1" />
 
+<img width="1203" height="248" alt="Screenshot 2026-10-16 183308" src="https://github.com/user-attachments/assets/ac244401-c56a-4020-b34c-386baf0605e3" />
 
 ### 4.2 API-struktur
 
