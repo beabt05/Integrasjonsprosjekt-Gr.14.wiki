@@ -452,8 +452,6 @@ En del av tiden har gått til møter og til å avklare oppgaver og beslutninger 
 
 #### Beab
 
-??
-
 #### Ife
 
 - Rammeverk var noe som vi var litt usikre på, Express var installert i `package.json`, og det lå en server fil med Express selv om vi hadde egentlig planlagt å bruke ren http. Til slutt så avtalte vi at vi skulle kun bruke ren http som betyr at vi leser forespørsel data fra strømmen selv og håndterer ruting manuelt.
@@ -572,6 +570,7 @@ Serveren svarer med JSON og riktig statuskode:
 En feilaktig forespørsel skal ikke kunne få serveren til å kræsje
 
 ### 2.6 Use case narrativ og diagram
+<img width="1920" height="1080" alt="use case" src="https://github.com/user-attachments/assets/00f250b4-98cd-4cdd-ac36-1b80ba342f92" />
 
 #### Use case story 1 (Ife): Andrea joins a study session
 
@@ -625,7 +624,7 @@ Eventuell utplassering av appen det kreves HTTPS beskyttelse av koblingen mellom
 
 > *[Sett inn komponentdiagram og eventuelt deployeringsdiagram som viser moduler, grensesnitt og kjøring på maskinvare.]*
 
-![[UML arkitekturdiagram](https://claude.ai/chat/images/arkitekturdiagram.png)](images/arkitekturdiagram.png)
+<img width="581" height="355" alt="UML" src="https://github.com/user-attachments/assets/acaef02e-5476-4353-ad5f-55cf8dfc59f6" />
 
 ### 3.3 Modulstruktur og ansvar
 
@@ -651,7 +650,8 @@ Node.js serveren kjører på serveren, mens klientside HTML, CSS og JavaScript k
 
 Tilgangskontroll også håndteres på serversiden, derfor sensitive opplysninger ikke eksponeres i nettleseren.
 
-![[Kjøring og drift](https://claude.ai/chat/images/kjoring-og-drift.png)](images/kjoring-og-drift.png)
+<img width="781" height="516" alt="server" src="https://github.com/user-attachments/assets/ac2dfb78-2230-4140-9768-55a72210507c" />
+
 
 I utviklingsmiljøet: Node.js og databasen kjører i Github; **codespaces**, cloud-basert utviklingsmiljø. Nettleseren kobler til Node.js via en videresendt port (f.eks. Port:3000 for nettleser og Port:8080 for MyPhpAdmin).
 
@@ -693,6 +693,8 @@ MariaDB brukes som database server i GitHub kodebasen. Den tilbyr god kompatibil
 
 Databaseløsningen for “Study Buddy” kode-prototypen er distribuerte i hver sine utvikler-stasjonene. Selv om det finnes noen alternativene for hvordan hver utvikler (dev) skal opprette verktøyene på sine egne PC-er, men MySQL og tabell-strukturene blir spesifisert til felles.
 
+<img width="967" height="316" alt="Screenshot 2026-10-14 202908" src="https://github.com/user-attachments/assets/15ffac88-cb07-4dcc-ad13-11fd81bd86e1" />
+
 ![[Tabellene i study_buddy-databasen i phpMyAdmin](https://claude.ai/chat/images/phpmyadmin-tabeller.png)](images/phpmyadmin-tabeller.png)
 
 > *[Metode, endepunkt, tilgangskrav, forespørsel og svar for valgte operasjoner.]*
@@ -701,7 +703,7 @@ Databaseløsningen for “Study Buddy” kode-prototypen er distribuerte i hver 
 
 > *[Viktige skjermbilder, flyt, validering og relevante klasser eller moduler.]*
 
-![[Figma-prototype av brukerflyten](https://claude.ai/chat/images/figma-flow.png)](images/figma-flow.png)
+<img width="442" height="156" alt="figma flow" src="https://github.com/user-attachments/assets/3a85a7f2-904c-46c4-9c74-b5017563a78f" />
 
 Høy fidelitet, brukertestbar prototype “flows” er forberedt for viedere utvikling av flyt og oppforsel av knapp og varierte front-end funksjoner. Vi bruker Figma for enkel front-end spesifisering av layout i app prototypen, og Code Pen for kodet testing HTML, CSS, JavaScript sketches. Det er en del av design prossessen som ligger ofte før Front-End. Vi starter uansett med noen tekiske og operasjonelle krav, og demonstrere interaksjoner og UI design, typografi, farger, utseeende skjermer og kan begynne a teste logic til burker navigering.
 
