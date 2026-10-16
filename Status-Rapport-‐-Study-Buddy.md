@@ -231,10 +231,15 @@ Serveren svarer med JSON og riktig statuskode:
 <p><em>This tab shows a scrollable list of the active sessions happening right now, each one showing the course code, a short title, and how many spots are filled. At the top there is a filter where she can narrow down the list by subject. She sets the filter to IDATG2102 and the list updates to show only algmet sessions. She sees a session that has 3/6 members and taps on it and sees the names of those in it along with an avatar/profile picture and a request to join button.</em></p>
 <p><em>A request is sent to the host while on Andrea’s screen it shows disables the button and shows “Pending”, the host accepts the request, and Andrea gets a notification/pop up that the request has been approved and which room the session is in. The session now shows in Andrea’s home tab.</em></p>
 <p><em>Another day Andrea wants to host her own study session for a different course, Operativ Systemer, since she couldn’t find one to join. She goes to the home tab and taps the + button. A form appears asking for subject/course from a searchable dropdown menu, location, date and time, max participants and a description which is optional. The session immediately appears on her home tab and everyone else’s sessions tab.</em></p>
-<p><a href="https://claude.ai/chat/images/use-case-diagram.png">Use case-diagram</a></p>
+<img width="1920" height="1080" alt="use case" src="https://github.com/user-attachments/assets/9dbbcef3-9f98-4501-92f8-8080152edfcc" />
+
+<p>Use case-diagram</p>
 <h3>2.7 Domenemodell</h3>
 <blockquote>
 <p><em>[Sett inn UML domenemodell med begreper, relasjoner og kardinalitet, for eksempel Bruker, Gruppe og Medlemskap.]</em></p>
+
+<img width="649" height="368" alt="UMLStudyBuddy2026-09-29" src="https://github.com/user-attachments/assets/c3712049-12d0-4e8c-b79a-ef0a5da25e19" />
+
 </blockquote>
 <p>Domenemodellen beskriver de viktigste entitetene, database attributene og relasjonene mellom dem. Databasedesiget implementerer modellen gjennom et relasjonelt databaseskjema som består av fem SQL tabeller.</p>
 <p>UML modellen og det relasjonelle schemaet representerer ulike aspekter av systemet. UML modellen beskriver domenets klasser, attributer og relasjonene mellom klassene. Det relasjonelle skjemaet beskriver hvordan disse elementene implementeres i databasen gjennom kolumner, knokkler, og begrensninger.</p>
