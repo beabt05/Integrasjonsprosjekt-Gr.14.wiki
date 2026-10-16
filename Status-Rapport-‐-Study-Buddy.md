@@ -680,7 +680,7 @@ Selv om vi har identifisert spesialiseringsomrader for a veilede oppgavedelegeri
 ![[Innhold i studenter-tabellen, hentet via MariaDB i terminalen](https://claude.ai/chat/images/studenter-tabell.png)](images/studenter-tabell.png)
 <img width="1203" height="248" alt="Screenshot 2026-10-16 183308" src="https://github.com/user-attachments/assets/45d40908-303f-44f2-a591-c557f939390f" />
 
-![[Figur X. MariaDB/SQL i GitHub Codespaces terminal viser strukturen til "Study Buddy" bruker-tabell.](https://claude.ai/chat/images/bruker-tabell-struktur.png)](images/bruker-tabell-struktur.png)
+![[Figur X. MariaDB/SQL i GitHub Codespaces terminal viser strukturen til "Study Buddy" bruker-tabell.]
 
 *Figur X. MariaDB/SQL i GitHub Codespaces terminal viser struktuen til "Study Buddy" bruker-tabell.*
 
