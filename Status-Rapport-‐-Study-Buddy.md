@@ -1,5 +1,6 @@
 
-[PROG2052 Integrasjonsprosjekt  Prosjektstatusrapport Gruppe 14.pdf]
+[PROG2052 Integrasjonsprosjekt  Prosjektstatusrapport Gruppe 14.pdf](https://github.com/user-attachments/files/33579821/PROG2052.Integrasjonsprosjekt.Prosjektstatusrapport.Gruppe.14.pdf)
+
 
   |  [[text](url)](https://studntnu-my.sharepoint.com/:w:/g/personal/artjo_ntnu_no/IQAdz3D4QGkmQ5pjG_0SWarwAUWYxaQ3O-blzsFzB5kijM0?e=aeyfcw)
 -- | --
@@ -31,7 +32,7 @@ Til dato vi har klarte:
 - Utvikle Study-Buddy konseptet
 - Spesifiser kjernefunksjonalitet: Lag UML-skjema, brukstilfellediagram og brukerhistoriefortellingen
 - Test-API-ruter med Postman
-  ![Test av API-rute i Postman](images/postman-api-test.png)
+<img width="850" height="176" alt="Screenshot 2026-09-20 101136" src="https://github.com/user-attachments/assets/01b2f36a-6041-4080-9194-50110142f07d" />
 - Hold ukentlige Scrum-økter og Teams-møter.
 - Følg timelisten og oppgaveutviklingen på veikart (Gantt fossefall og Milepaeler),
 - Spesifiser funksjonaliteten til front-end interaksjonsdesign i en foreløpig Figma-flyt,
@@ -237,7 +238,7 @@ Serveren svarer med JSON og riktig statuskode:
 </blockquote>
 <p>Domenemodellen beskriver de viktigste entitetene, database attributene og relasjonene mellom dem. Databasedesiget implementerer modellen gjennom et relasjonelt databaseskjema som består av fem SQL tabeller.</p>
 <p>UML modellen og det relasjonelle schemaet representerer ulike aspekter av systemet. UML modellen beskriver domenets klasser, attributer og relasjonene mellom klassene. Det relasjonelle skjemaet beskriver hvordan disse elementene implementeres i databasen gjennom kolumner, knokkler, og begrensninger.</p>
-<p><a href="https://claude.ai/chat/images/domenemodell-uml.png">UML domenemodell</a></p>
+<p>UML domenemodell</a></p>
 <p>Det kan viedere utforske med en ER –digram (Entity-relationship diagram) for a beskrive de ulike entitetine og hvilken relasjoner skal utformes på skjermen.</p>
 <h3>2.8 Prioritering og akseptansekriterier</h3>
 <blockquote>
@@ -370,8 +371,7 @@ Til dato vi har klarte:
 - Utvikle Study-Buddy konseptet
 - Spesifiser kjernefunksjonalitet: Lag UML-skjema, brukstilfellediagram og brukerhistoriefortellingen
 - Test-API-ruter med Postman
-
-  ![[Test av API-rute i Postman](https://claude.ai/chat/images/postman-api-test.png)](images/postman-api-test.png)
+<img width="850" height="176" alt="Screenshot 2026-09-20 101136" src="https://github.com/user-attachments/assets/f2418337-a5e2-4882-8a1a-d298f8f084fe" />
 
 - Hold ukentlige Scrum-økter og Teams-møter.
 - Følg timelisten og oppgaveutviklingen på veikart (Gantt fossefall og Milepaeler),
@@ -569,7 +569,6 @@ Serveren svarer med JSON og riktig statuskode:
 En feilaktig forespørsel skal ikke kunne få serveren til å kræsje
 
 ### 2.6 Use case narrativ og diagram
-<img width="1920" height="1080" alt="use case" src="https://github.com/user-attachments/assets/00f250b4-98cd-4cdd-ac36-1b80ba342f92" />
 
 #### Use case story 1 (Ife): Andrea joins a study session
 
@@ -585,17 +584,16 @@ En feilaktig forespørsel skal ikke kunne få serveren til å kræsje
 
 *Another day Andrea wants to host her own study session for a different course, Operativ Systemer, since she couldn’t find one to join. She goes to the home tab and taps the + button. A form appears asking for subject/course from a searchable dropdown menu, location, date and time, max participants and a description which is optional. The session immediately appears on her home tab and everyone else’s sessions tab.*
 
-![[Use case-diagram](https://claude.ai/chat/images/use-case-diagram.png)](images/use-case-diagram.png)
+<img width="1920" height="1080" alt="use case" src="https://github.com/user-attachments/assets/e14c5a6c-05e5-45c5-acd2-30e3d0ebf1f5" />
 
 ### 2.7 Domenemodell
 
-> *[Sett inn UML domenemodell med begreper, relasjoner og kardinalitet, for eksempel Bruker, Gruppe og Medlemskap.]*
+<img width="649" height="368" alt="UMLStudyBuddy2026-09-29" src="https://github.com/user-attachments/assets/391b8e0b-61b5-464f-b931-f0f874e47646" />
+
 
 Domenemodellen beskriver de viktigste entitetene, database attributene og relasjonene mellom dem. Databasedesiget implementerer modellen gjennom et relasjonelt databaseskjema som består av fem SQL tabeller.
 
 UML modellen og det relasjonelle schemaet representerer ulike aspekter av systemet. UML modellen beskriver domenets klasser, attributer og relasjonene mellom klassene. Det relasjonelle skjemaet beskriver hvordan disse elementene implementeres i databasen gjennom kolumner, knokkler, og begrensninger.
-
-![[UML domenemodell](https://claude.ai/chat/images/domenemodell-uml.png)](images/domenemodell-uml.png)
 
 Det kan viedere utforske med en ER –digram (Entity-relationship diagram) for a beskrive de ulike entitetine og hvilken relasjoner skal utformes på skjermen.
 
@@ -650,7 +648,6 @@ Node.js serveren kjører på serveren, mens klientside HTML, CSS og JavaScript k
 Tilgangskontroll også håndteres på serversiden, derfor sensitive opplysninger ikke eksponeres i nettleseren.
 
 <img width="781" height="516" alt="server" src="https://github.com/user-attachments/assets/ac2dfb78-2230-4140-9768-55a72210507c" />
-
 
 I utviklingsmiljøet: Node.js og databasen kjører i Github; **codespaces**, cloud-basert utviklingsmiljø. Nettleseren kobler til Node.js via en videresendt port (f.eks. Port:3000 for nettleser og Port:8080 for MyPhpAdmin).
 
