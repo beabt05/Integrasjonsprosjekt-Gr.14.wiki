@@ -260,7 +260,7 @@ Serveren svarer med JSON og riktig statuskode:
 <blockquote>
 <p><em>[Sett inn komponentdiagram og eventuelt deployeringsdiagram som viser moduler, grensesnitt og kjøring på maskinvare.]</em></p>
 </blockquote>
-<p><a href="https://claude.ai/chat/images/arkitekturdiagram.png">UML arkitekturdiagram</a></p>
+<p>UML arkitekturdiagram</a></p>
 <h3>3.3 Modulstruktur og ansvar</h3>
 <blockquote>
 <p><em>[Frontend, API/ruter, autentisering, grupper, datatilgang. Beskriv høy sammenheng og tydelige avhengigheter.]</em></p>
@@ -277,7 +277,8 @@ Serveren svarer med JSON og riktig statuskode:
 <h3>3.5 Kjøring og drift</h3>
 <p>Node.js serveren kjører på serveren, mens klientside HTML, CSS og JavaScript kjører i nettleseren. En SQL-database kjører som en separat tjeneste, koblet til via Node. Js serveren. En stor del av fordelen for <strong>NodeJs</strong> er asyncron prosessing som betyr mindre venting og effektiv nettverkskommunikasjon.</p>
 <p>Tilgangskontroll også håndteres på serversiden, derfor sensitive opplysninger ikke eksponeres i nettleseren.</p>
-<p><a href="https://claude.ai/chat/images/kjoring-og-drift.png">Kjøring og drift</a></p>
+<img width="781" height="516" alt="server" src="https://github.com/user-attachments/assets/086b1446-fdda-4030-8b0d-c96703563c52" />
+
 <p>I utviklingsmiljøet: Node.js og databasen kjører i Github; <strong>codespaces</strong>, cloud-basert utviklingsmiljø. Nettleseren kobler til Node.js via en videresendt port (f.eks. Port:3000 for nettleser og Port:8080 for MyPhpAdmin).</p>
 <p>I tilfellet <strong>XAMPP</strong> kjører databasen lokalt på utviklerens PC. NodeJS kjører uavhengig på PC-en.</p>
 <h3>3.6 Tilgangsstyring og observasjon</h3>
@@ -298,7 +299,7 @@ Vi spesifiserer for vert, admin, studenter, og gruppe- deltaker roller eller sta
 <blockquote>
 <p><em>[Tabeller, nøkler, relasjoner og relevante begrensninger.]</em></p>
 </blockquote>
-<p><a href="https://claude.ai/chat/images/studenter-tabell.png">Innhold i studenter-tabellen, hentet via MariaDB i terminalen</a></p>
+<p>Innhold i studenter-tabellen, hentet via MariaDB i terminalen</a></p>
 <p><a href="https://claude.ai/chat/images/bruker-tabell-struktur.png">Figur X. MariaDB/SQL i GitHub Codespaces terminal viser strukturen til "Study Buddy" bruker-tabell.</a></p>
 <p><em>Figur X. MariaDB/SQL i GitHub Codespaces terminal viser struktuen til "Study Buddy" bruker-tabell.</em></p>
 <h3>4.2 API-struktur</h3>
