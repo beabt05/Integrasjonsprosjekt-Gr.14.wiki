@@ -713,13 +713,9 @@ Selv om vi har identifisert spesialiseringsomrader for a veilede oppgavedelegeri
 
 > *[Tabeller, nøkler, relasjoner og relevante begrensninger.]*
 
-![[Innhold i studenter-tabellen, hentet via MariaDB i terminalen](https://claude.ai/chat/images/studenter-tabell.png)](images/studenter-tabell.png)
-<img width="1203" height="248" alt="Screenshot 2026-10-16 183308" src="https://github.com/user-attachments/assets/45d40908-303f-44f2-a591-c557f939390f" />
+<img width="1203" height="248" alt="Screenshot 2026-10-16 183308" src="https://github.com/user-attachments/assets/836c5036-f21f-4193-a2ad-c25451423e47" />
+<img width="864" height="368" alt="Screenshot 2026-10-14 202908" src="https://github.com/user-attachments/assets/5eab3d9e-0b4e-471c-9261-117edac73c54" />
 
-<img width="1203" height="248" alt="Screenshot 2026-10-16 183308" src="https://github.com/user-attachments/assets/d53fa845-ebda-43c0-915a-cc5af0404e41" />
-<img width="967" height="316" alt="Screenshot 2026-10-14 202908" src="https://github.com/user-attachments/assets/b005269d-ba63-4eb7-ad9e-da1d225436f1" />
-
-<img width="1203" height="248" alt="Screenshot 2026-10-16 183308" src="https://github.com/user-attachments/assets/ac244401-c56a-4020-b34c-386baf0605e3" />
 
 ### 4.2 API-struktur
 
