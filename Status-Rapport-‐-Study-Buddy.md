@@ -110,7 +110,10 @@ En del av tiden har gått til møter og til å avklare oppgaver og beslutninger 
  
 #### Beab
  
-??
+- Vi har vært flinke til å planlegge prosjektet og visualiserer hvordan vi ønsker sluttproduktet skal se ut, men ikke like god på å starte utvikling og produsere produktet. 
+- Utfordring med utviklingen kommer hovedsakelig fra dårlig kommunisering mellom gruppemedlemmer, der hvor enten viktigheten av oppgaver ikke har vært klargjort nok, eller fordelingen i seg selv har vært litt skjev.
+- Dette førte også til et litt ustrukturert repo i GitHub, som gjør det vanskeligere å sette i gang videre med utvikling av de neste funksjonalitetene.
+- Vi har satt oss ned og blitt enige at vi skal ha bedre kommunikasjon og samsvar mellom oppgaver, spesielt forholdet mellom frontend og backend, samtidig som et mer strukturert utviklingsmiljø.
  
 #### Ife
  
@@ -118,7 +121,8 @@ En del av tiden har gått til møter og til å avklare oppgaver og beslutninger 
 - Noen beslutninger og endringer ble ikke alltid tydelig kommunisert i gruppen. Det førte til at backend og frontend noen ganger bygget på ulike antakelser.
 - Backend arbeidet med autentisering, hashing og rå http som var nytt for meg og det tok mer tid enn estimert.
 - Emnet går bare dette semesteret så vi har valgt å prioritere en fungerende MVP framfor omfattende planlegging.
-#### Art (personlig refleksjon om hvor vi står nå)
+
+#### Art
  
 Jeg er enig i at tidsforpliktelse er avgjørende. Det tar ofte ødeleggende lang tid a handtere feil i pakkeinstallasjoner og kodespace. Og for a lære nye kodekonvensjoner og programmeringsspråk, Jeg vet av erfaring at det tar tid a forstå koding og arbeidsflyt. Selvfølgelig handler det om mer enn bare filstruktur. Likevel tror jeg at vi startet med et bredt utvalg av verktøy og metoder for a bidra. Jeg tror vi på dette stadiet bedre kan forstå behovet for mer design wireframes, og ER diagram f.eks. for a planlegge interaksjoner eller ‘visninger’ av dataene.
  
