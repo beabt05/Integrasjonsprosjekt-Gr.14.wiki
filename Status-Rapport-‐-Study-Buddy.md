@@ -191,24 +191,24 @@ Den overordnede arkitekturen ble definert tidlig på grunn av systemets funksjon
  
 > *[Tilgjengelighet, ytelse, nettleserstøtte, datalagring, vedlikehold og drift. Angi målbare kriterier der det er mulig.]*
 
-####Tilgjengelighet
+#### Tilgjengelighet
 
 Study Buddy skal utvikles som en mobilapplikasjon som er tilpasset bruk for telefoner. Applikasjonen skal være brukervennlig som skal fungere på ulike skjermstørelser. Målet er at studenter enklere skal bruke applikasjonen til å opprette, delta og finne studieøkter.
 
-####Ytelse
+#### Ytelse
 
 Systemet skal kunne håndtere forespørsler uten å ha unædvendige lange ventetider. Operasjoner som innlogging, registrering, henting av studieøkter osv. bør normalt ha en responstid på 2-5 sekunder.
 
-####Datalagring
+#### Datalagring
 
 Brukeropplysninger og informasjon om studieøkter skal bli lagret i en relasjonell database. Det blir brukt MySQL/MariaDB for dette foreløpig. Databasen skal sikre at informasjonen beholdes, selv om Node.js serveren startes på nytt.
 
 
-####Vedlikehold
+#### Vedlikehold
 
 Systemet skal ha en struktur som gjør det mulig å videreutvikle funksjonaliteten. Frontend, backend og database skal tydelig ha en fordeling som gjør det enkelt med oversikt. Prosjektet blir utviklet i Github, der hvor all koding, samarbeid og dokumentasjon av endringer.
 
-####Drift
+#### Drift
 
 I utviklingsfasen kjøres applikasjon enten i GitHub Codespaces, eller på et lokalt utviklingsmiljø. Backend kjøres på Node.js og kommuniserer med databasen. Systemet skal håndtere ugyldige forespørsler og databasefeil, slik at en feilaktig forespørsel ikke fører til systemfeil. 
  
