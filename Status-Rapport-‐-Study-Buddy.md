@@ -24,7 +24,7 @@ Denne malen samler status, krav, arkitektur, detaljdesign og MVP.
  
 ## 1 Kort statusrapport
  
-### Status per uke 42 – 16.10.26 (Ife, Beab, Art)
+### Status per uke 42 – 16.10.26
  
 Til dato vi har klarte:
  
@@ -45,7 +45,7 @@ Til dato vi har klarte:
 - Opprette individuelle dev miljoene (codespace eller noe koblet til MySQL/phpMyAdmin)
 - Lever brukertestbar prototye i Figma og kodet MVP-landingsside med skjemabasert sesjonsopprettelse og front-end skjerm baserte CRUD
 - Reflekter over individuelle bidrag og teamets utviklingsprosess, inkludert utført arbeid, utestående oppgaver og neste steg
-### 1.1 Utviklingsmiljø og valgte teknologier (Art)
+### 1.1 Utviklingsmiljø og valgte teknologier 
  
 > *[Lokalt miljø, GitHub, Node.js, database, front-end og begrunnelse for valgene.]*
  
@@ -55,7 +55,7 @@ NodeJS innebærer asynkront og ikke-blokkerende prosessing som er effektiv og sk
  
 CRUD-operasjoner kan initieres fra ulike lag, men bør sentraliseres i Node.js-API-et på backend-siden for å sikre konsistens, validering, sikkerhet og dataintegritet.
  
-### 1.2 Implementert kjernefunksjonalitet (Ife)
+### 1.2 Implementert kjernefunksjonalitet 
  
 #### Registrering
  
@@ -78,7 +78,7 @@ Kontotype for moderering, for eksempel å fjerne brukere eller økter og håndte
  
 #### Gruppedannelse med CRUD
  
-### 1.3 Scrum og Scrumboard (Beab)
+### 1.3 Scrum og Scrumboard
  
 > *[Sprintlengde, oppgaver, ansvar, møter og hvordan tavlen brukes.]*
  
@@ -90,7 +90,7 @@ Sprintmøtene varer vanligvis mellom én og to timer. Her fastsetter vi målet f
  
 Scrum-boardet gir oversikt over arbeidsoppgaver og fremdrift i prosjektet. Hver arbeidsoppgave opprettes som et eget issue i GitHub, som deretter tildeles en ansvarlig og flyttes mellom kolonnene på boardet. **Product Backlog** inneholder oppgavene og funksjonene som skal gjennomføres i løpet av prosjektet, mens **To Do** viser oppgavene som er valgt ut for den aktuelle sprinten. Når arbeidet med en oppgave starter, flyttes den til **In Progress**. Deretter går den videre til **Testing** for kontroll og gjennomgang, og ferdige oppgaver flyttes til **Done**. Vi bruker også *labels* til å kategorisere oppgavene etter blant annet tema, estimert tidsbruk og prioritet.
  
-### 1.4 Timebruk og framdrift (Beab)
+### 1.4 Timebruk og framdrift
  
 > *[Timer per aktivitet eller sprint, avvik fra plan og neste milepæl.]*
  
@@ -104,7 +104,7 @@ En del av tiden har gått til møter og til å avklare oppgaver og beslutninger 
  
 ![Timebruk per sprint](images/timebruk.png)
  
-### 1.5 Utfordringer og tiltak (Beab, Ife, Art)
+### 1.5 Utfordringer og tiltak 
  
 > *[Tekniske og organisatoriske utfordringer, løste problemer og åpne blokkeringer.]*
  
@@ -130,7 +130,7 @@ Det har alltid vært noe a gjøre, enten det er a skrive, lage et diagram, kode 
  
 > *Omfang: Nummerer kravene slik at de kan spores til implementering og test.*
  
-### 2.1 Formål og avgrensning (Ife)
+### 2.1 Formål og avgrensning
  
 > *[Målgruppe, behov, systemets grenser og forutsetninger.]*
  
@@ -187,7 +187,7 @@ Den overordnede arkitekturen ble definert tidlig på grunn av systemets funksjon
  
 > *[Tilgjengelighet, ytelse, nettleserstøtte, datalagring, vedlikehold og drift. Angi målbare kriterier der det er mulig.]*
  
-### 2.5 Sikkerhetskrav (Ife)
+### 2.5 Sikkerhetskrav
  
 > *[Autentisering, autorisasjon per rolle, passordlagring, inputvalidering, sesjoner, persondata og feilhåndtering.]*
  
