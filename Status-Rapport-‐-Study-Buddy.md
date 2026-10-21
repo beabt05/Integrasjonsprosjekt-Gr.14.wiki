@@ -273,6 +273,8 @@ Serveren svarer med JSON og riktig statuskode:
 <p>UML modellen og det relasjonelle schemaet representerer ulike aspekter av systemet. UML modellen beskriver domenets klasser, attributer og relasjonene mellom klassene. Det relasjonelle skjemaet beskriver hvordan disse elementene implementeres i databasen gjennom kolumner, knokkler, og begrensninger.</p>
 <p>UML domenemodell</a></p>
 <p>Det kan viedere utforske med en ER –digram (Entity-relationship diagram) for a beskrive de ulike entitetine og hvilken relasjoner skal utformes på skjermen.</p>
+<img width="301" height="290" alt="ER" src="https://github.com/user-attachments/assets/6898d06f-e2aa-4744-9cfb-481e0925ce92" />
+
 <h3>2.8 Prioritering og akseptansekriterier</h3>
 <blockquote>
 <p><em>[Marker MVP-krav og beskriv hvordan hvert sentrale krav verifiseres.]</em></p>
