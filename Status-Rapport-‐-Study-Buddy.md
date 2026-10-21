@@ -124,7 +124,10 @@ En del av tiden har gått til møter og til å avklare oppgaver og beslutninger 
 
 #### Art
  
-Jeg er enig i at tidsforpliktelse er avgjørende. Det tar ofte ødeleggende lang tid a handtere feil i pakkeinstallasjoner og kodespace. Og for a lære nye kodekonvensjoner og programmeringsspråk, Jeg vet av erfaring at det tar tid a forstå koding og arbeidsflyt. Selvfølgelig handler det om mer enn bare filstruktur. Likevel tror jeg at vi startet med et bredt utvalg av verktøy og metoder for a bidra. Jeg tror vi på dette stadiet bedre kan forstå behovet for mer design wireframes, og ER diagram f.eks. for a planlegge interaksjoner eller ‘visninger’ av dataene.
+Jeg er enig i at tidsforpliktelse er avgjørende. Det tar ofte ødeleggende lang tid a handtere feil i pakkeinstallasjoner og kodespace. Og for a lære nye kodekonvensjoner og programmeringsspråk, Jeg vet av erfaring at det tar tid a forstå koding og arbeidsflyt. Selvfølgelig handler det om mer enn bare filstruktur. Likevel tror jeg at vi startet med et bredt utvalg av verktøy og metoder for a bidra. Jeg tror vi på dette stadiet bedre kan forstå behovet for mer design task flows, wireframes, og ER diagram f.eks. for a planlegge interaksjoner eller ‘visninger’ av dataene.
+
+<img width="715" height="232" alt="task flow" src="https://github.com/user-attachments/assets/1fc73a23-7279-42d5-9ef5-15aad83ef711" />
+
  
 Det har alltid vært noe a gjøre, enten det er a skrive, lage et diagram, kode en skisse, med Code-Pen, tegne en wireframe, kartlegge datarelasjoner i en UML eller ER diagram, lage et brukstilfelle diagram (use-case) eller en narrativ. Vi kunne presentere resultatene til den spørreundersøkelsen, planlegge brukervennlighetstesting, dokumentere prosjekt milepæler, lære mer om kodefunkjonalitet som CRUD eller illustrere en databehandlingsoperasjon. Hver dev eller web-utvikler bor kunne vise resultatene av sin innsats den sist uke på hvert scrum- oppmøte på torsdager, og de må være ansvarlig for a dokumentere det til de andre i teamet. Vi bor øve på a komme frem til noe til leverbar for produktet hver uke. Na har vi en dataoppsett a jobbe med.… men visningen og relasjonene vi ønsker a presentere for brukeren av Study Buddy krever mer vurdering for vi koder den ut.
  
