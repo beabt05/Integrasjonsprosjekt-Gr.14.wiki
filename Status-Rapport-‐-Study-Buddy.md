@@ -713,8 +713,8 @@ Selv om vi har identifisert spesialiseringsomrader for a veilede oppgavedelegeri
 
 > *[Tabeller, nøkler, relasjoner og relevante begrensninger.]*
 
-<img width="1203" height="248" alt="Screenshot 2026-10-16 183308" src="https://github.com/user-attachments/assets/836c5036-f21f-4193-a2ad-c25451423e47" />
-<img width="864" height="368" alt="Screenshot 2026-10-14 202908" src="https://github.com/user-attachments/assets/5eab3d9e-0b4e-471c-9261-117edac73c54" />
+<img width="629" height="203" alt="MariaDB" src="https://github.com/user-attachments/assets/e422fb32-6927-489d-a3e0-8aa10facf9d6" />
+
 
 
 ### 4.2 API-struktur
