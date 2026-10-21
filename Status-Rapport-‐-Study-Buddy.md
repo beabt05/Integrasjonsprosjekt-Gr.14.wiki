@@ -713,7 +713,8 @@ Selv om vi har identifisert spesialiseringsomrader for a veilede oppgavedelegeri
 
 > *[Tabeller, nøkler, relasjoner og relevante begrensninger.]*
 
-<img width="629" height="203" alt="MariaDB" src="https://github.com/user-attachments/assets/e422fb32-6927-489d-a3e0-8aa10facf9d6" />
+<img width="1203" height="248" alt="Maria1" src="https://github.com/user-attachments/assets/5f4541c3-1c2f-4696-b752-cd60ffebc714" />
+
 
 
 
